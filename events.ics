@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:Pokémon GO Events
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261209T060000
 DTEND:20261215T220000
 SUMMARY:Mega Gengar in Mega Raids
@@ -16,7 +16,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026@scraped
  duck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261209T060000
 DTEND:20261215T220000
 SUMMARY:Pokémon Champions Celebration 5-star Raid Battles
@@ -29,7 +29,7 @@ URL:https://leekduck.com/events/pokemon-champions-celebration-5-star-raid-b
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261216T180000
 DTEND:20261216T190000
 SUMMARY:Ho-Oh Raid Hour
@@ -38,7 +38,7 @@ URL:https://leekduck.com/events/raidhour20261216/
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261211T170000
 DTEND:20261216T235900
 SUMMARY:Minior Showers: Geminids 2026
@@ -48,7 +48,7 @@ URL:https://leekduck.com/events/minior-showers-geminids-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261217T180000
 DTEND:20261217T190000
 SUMMARY:Bergmite Spotlight Hour
@@ -58,7 +58,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2026-12-17/
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261219T000000
 DTEND:20261219T235900
 SUMMARY:Clone Special Raid Day
@@ -68,7 +68,7 @@ URL:https://leekduck.com/events/clone-special-raid-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261215T100000
 DTEND:20261221T200000
 SUMMARY:Choose Your Path: Daydream Destinations (December 15\, 2026)
@@ -79,7 +79,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261221T060000
 DTEND:20261221T210000
 SUMMARY:Dynamax Alolan Sandshrew during Max Monday
@@ -89,7 +89,7 @@ URL:https://leekduck.com/events/max-mondays-2026-12-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261216T060000
 DTEND:20261222T220000
 SUMMARY:Ho-Oh in 5-star Raid Battles
@@ -99,7 +99,7 @@ URL:https://leekduck.com/events/ho-oh-in-5-star-raid-battles-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261216T060000
 DTEND:20261222T220000
 SUMMARY:Mega Skarmory in Mega Raids
@@ -109,7 +109,7 @@ URL:https://leekduck.com/events/mega-skarmory-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261223T180000
 DTEND:20261223T190000
 SUMMARY:Lugia Raid Hour
@@ -118,7 +118,7 @@ URL:https://leekduck.com/events/raidhour20261223/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261224T180000
 DTEND:20261224T190000
 SUMMARY:Delibird Spotlight Hour
@@ -128,7 +128,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2026-12-24/
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261226T110000
 DTEND:20261226T170000
 SUMMARY:Chingling Hatch Day
@@ -137,7 +137,7 @@ URL:https://leekduck.com/events/chingling-hatch-day-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261222T100000
 DTEND:20261228T200000
 SUMMARY:Winter Holiday 2026
@@ -146,7 +146,7 @@ URL:https://leekduck.com/events/winter-holiday-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261228T060000
 DTEND:20261228T210000
 SUMMARY:Dynamax Magikarp during Max Monday
@@ -156,7 +156,7 @@ URL:https://leekduck.com/events/max-mondays-2026-12-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261223T060000
 DTEND:20261229T220000
 SUMMARY:Lugia in 5-star Raid Battles
@@ -166,7 +166,7 @@ URL:https://leekduck.com/events/lugia-in-5-star-raid-battles-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261223T060000
 DTEND:20261229T220000
 SUMMARY:Mega Glalie in Mega Raids
@@ -176,7 +176,7 @@ URL:https://leekduck.com/events/mega-glalie-in-mega-raids-december-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261230T180000
 DTEND:20261230T190000
 SUMMARY:Tornadus (Therian Forme)\, Thundurus (Therian Forme)\, and Landorus
@@ -186,7 +186,7 @@ URL:https://leekduck.com/events/raidhour20261230/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261231T180000
 DTEND:20261231T190000
 SUMMARY:Plusle and Minun Spotlight Hour
@@ -196,7 +196,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2026-12-31/
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270102T140000
 DTEND:20270102T170000
 SUMMARY:Treecko Community Day Classic
@@ -208,7 +208,7 @@ URL:https://leekduck.com/events/january-communitydayclassic2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261229T100000
 DTEND:20270104T200000
 SUMMARY:New Year's 2027
@@ -217,7 +217,7 @@ URL:https://leekduck.com/events/new-years-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270104T060000
 DTEND:20270104T210000
 SUMMARY:Dynamax Roggenrola during Max Monday
@@ -227,7 +227,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-04/
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261202T060000
 DTEND:20270105T220000
 SUMMARY:Shadow Dialga in Shadow Raids
@@ -238,7 +238,7 @@ URL:https://leekduck.com/events/shadow-dialga-in-shadow-raids-december-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261230T060000
 DTEND:20270105T220000
 SUMMARY:Mega Falinks in Mega Raids
@@ -249,7 +249,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20261230T060000
 DTEND:20270105T220000
 SUMMARY:Tornadus\, Thundurus\, and Landorus (Therian Formes) in 5-star Raid
@@ -262,7 +262,7 @@ URL:https://leekduck.com/events/tornadus-thundurus-landorus-therian-formes-
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270106@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270106T180000
 DTEND:20270106T190000
 SUMMARY:Mega Latios Raid Hour
@@ -271,7 +271,7 @@ URL:https://leekduck.com/events/raidhour20270106/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270107T180000
 DTEND:20270107T190000
 SUMMARY:Machop Spotlight Hour
@@ -281,7 +281,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2027-01-07/
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270109T140000
 DTEND:20270109T170000
 SUMMARY:Super Mega Raid Day
@@ -291,7 +291,7 @@ URL:https://leekduck.com/events/super-mega-raid-day-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270105T100000
 DTEND:20270111T200000
 SUMMARY:Winter Marathon: Warming Up
@@ -301,7 +301,7 @@ URL:https://leekduck.com/events/winter-marathon-warming-up-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270111T060000
 DTEND:20270111T210000
 SUMMARY:Dynamax Slowpoke during Max Monday
@@ -311,7 +311,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-11/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latios-in-mega-raids-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270106T060000
 DTEND:20270112T220000
 SUMMARY:Mega Latios in Mega Raids
@@ -321,7 +321,7 @@ URL:https://leekduck.com/events/mega-latios-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270113@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270113T180000
 DTEND:20270113T190000
 SUMMARY:Mega Latias Raid Hour
@@ -330,7 +330,7 @@ URL:https://leekduck.com/events/raidhour20270113/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270114T180000
 DTEND:20270114T190000
 SUMMARY:Shroomish Spotlight Hour
@@ -341,7 +341,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2027-01-14/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20260925T100000
 DTEND:20270115T200000
 SUMMARY:adidas × Pokémon Timed Research
@@ -350,17 +350,22 @@ URL:https://leekduck.com/events/pokemon-x-adidas-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270116T140000
 DTEND:20270116T170000
-SUMMARY:January Community Day
-DESCRIPTION:Community Day\n\nhttps://leekduck.com/events/january-communityd
- ay2027/
+SUMMARY:Charcadet Community Day
+DESCRIPTION:Community Day\nFeatured: Charcadet\nBonuses:\n• Increased Spa
+ wns\n• 3x Catch Stardust\n• 2x Catch Candy\n• 2x Chance for Trainers
+  level 31 and up to receive Candy XL from catching Pokémon\n• 3-hour In
+ cense\n• 1-hour Lures*\n• One additional Special Trade for a maximum o
+ f two for the day*\n• 50% less Stardust for trades*\nShinies: Charcadet\
+ , Armarouge\, Ceruledge ✨\n\nhttps://leekduck.com/events/january-communi
+ tyday2027/
 URL:https://leekduck.com/events/january-communityday2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270112T100000
 DTEND:20270118T200000
 SUMMARY:Choose Your Path: Daydream Destinations (January 12\, 2027)
@@ -371,7 +376,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270118T060000
 DTEND:20270118T210000
 SUMMARY:Dynamax Mareanie during Max Monday
@@ -381,7 +386,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-18/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-latias-in-mega-raids-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270113T060000
 DTEND:20270119T220000
 SUMMARY:Mega Latias in Mega Raids
@@ -391,7 +396,7 @@ URL:https://leekduck.com/events/mega-latias-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270120@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270120T180000
 DTEND:20270120T190000
 SUMMARY:Raikou\, Entei\, and Suicune Raid Hour
@@ -400,7 +405,7 @@ URL:https://leekduck.com/events/raidhour20270120/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270121T180000
 DTEND:20270121T190000
 SUMMARY:Goldeen\, Remoraid\, and Finneon Spotlight Hour
@@ -410,7 +415,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2027-01-21/
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270119T100000
 DTEND:20270125T200000
 SUMMARY:Gone Fishing
@@ -419,7 +424,7 @@ URL:https://leekduck.com/events/gone-fishing-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270125T060000
 DTEND:20270125T210000
 SUMMARY:Dynamax Trapinch during Max Monday
@@ -429,7 +434,7 @@ URL:https://leekduck.com/events/max-mondays-2027-01-25/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-mawile-in-mega-raids-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270120T060000
 DTEND:20270126T220000
 SUMMARY:Mega Mawile in Mega Raids
@@ -439,7 +444,7 @@ URL:https://leekduck.com/events/mega-mawile-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:raikou-entei-suicune-in-5-star-raid-battles-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270120T060000
 DTEND:20270126T220000
 SUMMARY:Raikou\, Entei\, and Suicune in 5-star Raid Battles
@@ -451,7 +456,7 @@ URL:https://leekduck.com/events/raikou-entei-suicune-in-5-star-raid-battles
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20270127@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270127T180000
 DTEND:20270127T190000
 SUMMARY:Reshiram Raid Hour
@@ -460,7 +465,7 @@ URL:https://leekduck.com/events/raidhour20270127/
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270128T180000
 DTEND:20270128T190000
 SUMMARY:Stunky Spotlight Hour
@@ -470,7 +475,7 @@ URL:https://leekduck.com/events/pokemonspotlighthour2027-01-28/
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270130T140000
 DTEND:20270130T170000
 SUMMARY:Super Mega Raid Day
@@ -480,7 +485,7 @@ URL:https://leekduck.com/events/super-mega-raid-day-january-30-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270126T100000
 DTEND:20270201T200000
 SUMMARY:Choose Your Path: Daydream Destinations (January 26\, 2027)
@@ -491,7 +496,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-palkia-in-shadow-raids-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270106T060000
 DTEND:20270202T220000
 SUMMARY:Shadow Palkia in Shadow Raids
@@ -501,7 +506,7 @@ URL:https://leekduck.com/events/shadow-palkia-in-shadow-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-steelix-in-mega-raids-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270127T060000
 DTEND:20270202T220000
 SUMMARY:Mega Steelix in Mega Raids
@@ -511,7 +516,7 @@ URL:https://leekduck.com/events/mega-steelix-in-mega-raids-january-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:reshiram-in-5-star-raid-battles-january-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270127T060000
 DTEND:20270202T220000
 SUMMARY:Reshiram in 5-star Raid Battles
@@ -522,7 +527,7 @@ URL:https://leekduck.com/events/reshiram-in-5-star-raid-battles-january-202
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270206T140000
 DTEND:20270206T170000
 SUMMARY:February Community Day
@@ -532,7 +537,7 @@ URL:https://leekduck.com/events/february-communityday2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270213T140000
 DTEND:20270213T170000
 SUMMARY:Raid Day
@@ -541,7 +546,7 @@ URL:https://leekduck.com/events/raid-day-february-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270216T100000
 DTEND:20270221T200000
 SUMMARY:Choose Your Path: Daydream Destinations (February 16\, 2027)
@@ -552,7 +557,7 @@ URL:https://leekduck.com/events/choose-your-path-daydream-destinations-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270503T170000
 DTEND:20270508T235900
 SUMMARY:Minior Showers: Eta Aquariids 2027
@@ -562,7 +567,7 @@ URL:https://leekduck.com/events/minior-showers-eta-aquariids-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270728T170000
 DTEND:20270802T235900
 SUMMARY:Minior Showers: Southern Delta Aquariids 2027
@@ -573,7 +578,7 @@ URL:https://leekduck.com/events/minior-showers-southern-delta-aquariids-202
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027@scrapedduck
-DTSTAMP:20261216T052451Z
+DTSTAMP:20261216T203717Z
 DTSTART:20270810T170000
 DTEND:20270815T235900
 SUMMARY:Minior Showers: Perseids 2027
